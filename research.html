@@ -50,9 +50,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css?v=20260618">
+    <link rel="stylesheet" href="css/style.css?v=20261022">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
         <div class="nav-container">
             <a href="index.html" class="logo">QUB <span>ML Lab</span><small>since 2025.09</small></a>
@@ -71,10 +72,11 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <section class="section">
             <h1 class="page-title">Research Areas</h1>
             <p class="lead">Our work is motivated by a simple problem: high-performing AI systems are often trained and evaluated with imperfect information. We develop methods that make learning, evaluation, and reasoning more reliable in those conditions.</p>
+            <p>For several years the lab worked at the <strong>model-construction stage</strong>, on learning from supervision that is noisy, coarse, or drawn from outside the label space. As foundation models have made intervention at that stage progressively impractical &mdash; most deployed models are called rather than built &mdash; our focus has moved to the <strong>inference stage</strong>: how to quantify the risk of a given prediction, and what can still be guaranteed when the evidence used to assess it is itself imperfect.</p>
 
             <div class="research-grid">
                 <article class="research-card">

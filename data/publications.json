@@ -1,21 +1,55 @@
 [
   {
     "year": "2026",
-    "title": "Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges",
-    "authors": ["Chen Feng", "M. Shen",  "A. Balashankar", "C. Gerner-Beuerle", "M. Rodrigues"],
-    "venue": "International Conference on Learning Representations (ICLR), 2026",
-    "note": "Co-first author",
+    "title": "ViewSAM: Learning View-aware Semantics for Weakly Supervised Cross-view Referring Multi-Object Tracking",
+    "authors": [
+      "J. Ge",
+      "X. Zhang",
+      "J. Cao",
+      "B. Liu",
+      "F. Deuser",
+      "C. Liu",
+      "W. Gong",
+      "S. Li",
+      "J. Shao",
+      "W. Wu",
+      "Chen Feng",
+      "I. Patras"
+    ],
+    "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026",
+    "links": []
+  },
+  {
+    "year": "2026",
+    "title": "AGraphHF: Adversarial Graph-based Multimodal Learning for Heart Failure Risk Prediction",
+    "authors": [
+      "T. H. Mamo",
+      "M. Hasanuzzaman",
+      "H. Wang",
+      "Chen Feng",
+      "P. Lio"
+    ],
+    "venue": "Artificial Intelligence in Medicine (AIIM), 2026",
     "links": [
       {
-        "label": "OpenReview",
-        "url": "https://openreview.net/forum?id=hEhxreaLdU"
+        "label": "DOI",
+        "url": "https://doi.org/10.1016/j.artmed.2026.103547"
       }
     ]
   },
   {
     "year": "2026",
     "title": "Deconstructing the Failure of Ideal Noise Correction: A Three-Pillar Diagnosis",
-    "authors": ["Chen Feng", "Z. Zhi", "Z. Huang", "J. Ge", "L. Xiao", "N. Sebe", "G. Tzimiropoulos", "I. Patras"],
+    "authors": [
+      "Chen Feng",
+      "Z. Zhi",
+      "Z. Huang",
+      "J. Ge",
+      "L. Xiao",
+      "N. Sebe",
+      "G. Tzimiropoulos",
+      "I. Patras"
+    ],
     "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026",
     "note": "First author",
     "links": [
@@ -27,8 +61,34 @@
   },
   {
     "year": "2026",
+    "title": "Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges",
+    "authors": [
+      "Chen Feng",
+      "M. Shen",
+      "A. Balashankar",
+      "C. Gerner-Beuerle",
+      "M. R. D. Rodrigues"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR), 2026",
+    "note": "Co-first author",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=hEhxreaLdU"
+      }
+    ]
+  },
+  {
+    "year": "2026",
     "title": "Beyond Training for Cultural Awareness: The Role of Dataset Linguistic Structure in Large Language Models",
-    "authors": ["R. I. Masoud", "Chen Feng", "S. Asano", "S. Alshahrani", "P. C. Treleaven", "M. R. D. Rodrigues"],
+    "authors": [
+      "R. I. Masoud",
+      "Chen Feng",
+      "S. Asano",
+      "S. Alshahrani",
+      "P. C. Treleaven",
+      "M. R. D. Rodrigues"
+    ],
     "venue": "ICLR 2026 Workshop on Navigating and Addressing Data Problems for Foundation Models",
     "links": [
       {
@@ -40,7 +100,17 @@
   {
     "year": "2025",
     "title": "TFAR: A Training-Free Framework for Autonomous Reliable Reasoning in Visual Question Answering",
-    "authors": ["Z. Zhi", "Chen Feng", "A. Daneshmend", "M. Orlu", "A. Demosthenous", "L. Yin", "D. Li", "Z. Liu", "M. R. D. Rodrigues"],
+    "authors": [
+      "Z. Zhi",
+      "Chen Feng",
+      "A. Daneshmend",
+      "M. Orlu",
+      "A. Demosthenous",
+      "L. Yin",
+      "D. Li",
+      "Z. Liu",
+      "M. R. D. Rodrigues"
+    ],
     "venue": "Transactions on Machine Learning Research (TMLR), 2025",
     "links": [
       {
@@ -51,21 +121,14 @@
   },
   {
     "year": "2025",
-    "title": "PROSAC: Provably Safe Certification for Machine Learning Models under Adversarial Attacks",
-    "authors": ["Chen Feng", "Z. Liu", "Z. Zhi", "I. Bogunovic", "C. Gerner-Beuerle", "M. Rodrigues"],
-    "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2025, Oral",
-    "note": "First author",
-    "links": [
-      {
-        "label": "DOI",
-        "url": "https://doi.org/10.1609/aaai.v39i3.32300"
-      }
-    ]
-  },
-  {
-    "year": "2025",
     "title": "Unveiling Open-Set Noise: Theoretical Insights into Label Noise",
-    "authors": ["Chen Feng", "N. Sebe", "G. Tzimiropoulos", "M. R. D. Rodrigues", "I. Patras"],
+    "authors": [
+      "Chen Feng",
+      "N. Sebe",
+      "G. Tzimiropoulos",
+      "M. R. D. Rodrigues",
+      "I. Patras"
+    ],
     "venue": "ACM International Conference on Multimedia (ACM MM), 2025",
     "note": "First author",
     "links": [
@@ -76,10 +139,59 @@
     ]
   },
   {
-    "year": "2024 and Earlier",
+    "year": "2025",
+    "title": "Gen4Track: A Tuning-free Data Augmentation Framework via Self-correcting Diffusion Model for Vision-Language Tracking",
+    "authors": [
+      "J. Ge",
+      "X. Zhang",
+      "J. Cao",
+      "X. Zhu",
+      "W. Liu",
+      "Q. Gao",
+      "B. Cao",
+      "K. Wang",
+      "C. Liu",
+      "B. Liu",
+      "Chen Feng",
+      "I. Patras"
+    ],
+    "venue": "ACM International Conference on Multimedia (ACM MM), 2025",
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1145/3746027.3754956"
+      }
+    ]
+  },
+  {
+    "year": "2025",
+    "title": "PROSAC: Provably Safe Certification for Machine Learning Models under Adversarial Attacks",
+    "authors": [
+      "Chen Feng",
+      "Z. Liu",
+      "Z. Zhi",
+      "I. Bogunovic",
+      "C. Gerner-Beuerle",
+      "M. R. D. Rodrigues"
+    ],
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2025, Oral",
+    "note": "First author",
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1609/aaai.v39i3.32300"
+      }
+    ]
+  },
+  {
+    "year": "2024",
     "title": "NoiseBox: Towards More Efficient and Effective Learning with Noisy Labels",
-    "authors": ["Chen Feng", "G. Tzimiropoulos", "I. Patras"],
-    "venue": "IEEE Transactions on Circuits and Systems for Video Technology, 2024",
+    "authors": [
+      "Chen Feng",
+      "G. Tzimiropoulos",
+      "I. Patras"
+    ],
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2024",
     "note": "First author",
     "links": [
       {
@@ -89,9 +201,13 @@
     ]
   },
   {
-    "year": "2024 and Earlier",
+    "year": "2024",
     "title": "CLIPCleaner: Cleaning Noisy Labels with CLIP",
-    "authors": ["Chen Feng", "G. Tzimiropoulos", "I. Patras"],
+    "authors": [
+      "Chen Feng",
+      "G. Tzimiropoulos",
+      "I. Patras"
+    ],
     "venue": "ACM International Conference on Multimedia (ACM MM), 2024",
     "note": "First author",
     "links": [
@@ -102,15 +218,88 @@
     ]
   },
   {
-    "year": "2024 and Earlier",
+    "year": "2024",
+    "title": "LAFS: Landmark-based Facial Self-supervised Learning for Face Recognition",
+    "authors": [
+      "Z. Sun",
+      "Chen Feng",
+      "I. Patras",
+      "G. Tzimiropoulos"
+    ],
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024",
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/CVPR52733.2024.00162"
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "title": "Self-Supervised Representation Learning with Cross-Context Learning between Global and Hypercolumn Features",
+    "authors": [
+      "Z. Gao",
+      "Chen Feng",
+      "I. Patras"
+    ],
+    "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2024",
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/WACV57701.2024.00179"
+      }
+    ]
+  },
+  {
+    "year": "2023",
     "title": "MaskCon: Masked Contrastive Learning for Coarse-Labelled Dataset",
-    "authors": ["Chen Feng", "I. Patras"],
+    "authors": [
+      "Chen Feng",
+      "I. Patras"
+    ],
     "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023",
     "note": "First author",
     "links": [
       {
         "label": "DOI",
         "url": "https://doi.org/10.1109/CVPR52729.2023.01907"
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "title": "SSR: An Efficient and Robust Framework for Learning with Unknown Label Noise",
+    "authors": [
+      "Chen Feng",
+      "G. Tzimiropoulos",
+      "I. Patras"
+    ],
+    "venue": "British Machine Vision Conference (BMVC), 2022",
+    "note": "First author",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://papers.bmvc2022.cvml.group/0372.pdf"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2111.11288"
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "title": "Adaptive Soft Contrastive Learning",
+    "authors": [
+      "Chen Feng",
+      "I. Patras"
+    ],
+    "venue": "International Conference on Pattern Recognition (ICPR), 2022",
+    "note": "First author",
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/ICPR56361.2022.9956660"
       }
     ]
   }

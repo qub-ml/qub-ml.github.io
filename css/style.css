@@ -304,6 +304,7 @@ main {
 
 .hero-visual img {
     width: 100%;
+    height: auto;
     aspect-ratio: 4 / 3;
     object-fit: cover;
 }
@@ -829,5 +830,69 @@ main {
 
     .focus-item {
         padding-left: 14px;
+    }
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 40;
+    top: 8px;
+    left: 8px;
+    padding: 10px 16px;
+    border: 1px solid var(--qub-red);
+    border-radius: 7px;
+    background: #fff;
+    font-weight: 800;
+    transform: translateY(-150%);
+    transition: transform 0.18s ease;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.hero-visual picture,
+.profile > picture {
+    display: block;
+}
+
+.enquiry-subject {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(214, 0, 79, 0.22);
+}
+
+.enquiry-subject code {
+    display: inline-block;
+    margin: 8px 0;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 6px 10px;
+    background: #fff;
+    color: var(--qub-red-dark);
+    font-size: 0.9em;
+    font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .card:hover,
+    .research-card:hover,
+    .join-box:hover,
+    .member-card:hover,
+    .button:hover,
+    .button-secondary:hover {
+        transform: none;
     }
 }
