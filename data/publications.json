@@ -1,5 +1,48 @@
 [
   {
+    "year": "2027",
+    "title": "One Source, Many Traces: Source-Level Unlearning for Evolving LLM Agent Memory",
+    "authors": [
+      "Z. Li",
+      "G. Chen",
+      "X. Zhang",
+      "Y. Liu",
+      "H. Zhou",
+      "X.-F. Han",
+      "J. Guo",
+      "Chen Feng",
+      "J. Huang"
+    ],
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2027",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=ypRKD4IGpX"
+      }
+    ]
+  },
+  {
+    "year": "2027",
+    "title": "ManiTrace: Tracing Geometric Manifold Deviations for Generalizable Manipulated Activity Localization",
+    "authors": [
+      "S. Gao",
+      "X. Zhang",
+      "Z. Jiang",
+      "J. Sun",
+      "Chen Feng",
+      "M. Xu",
+      "H. Chang",
+      "S. Cai"
+    ],
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI), 2027",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=2P8UcXGUbL"
+      }
+    ]
+  },
+  {
     "year": "2026",
     "title": "ViewSAM: Learning View-aware Semantics for Weakly Supervised Cross-view Referring Multi-Object Tracking",
     "authors": [
