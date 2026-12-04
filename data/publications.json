@@ -43,6 +43,24 @@
     ]
   },
   {
+    "year": "2027",
+    "title": "RouteTrace: Membership Inference from Routed Update Traces in Mixture-of-Experts Models",
+    "authors": [
+      "J. Liao",
+      "W. Li",
+      "Y. Liu",
+      "Chen Feng",
+      "Y. Hou"
+    ],
+    "venue": "AAAI 2027 Workshop on Security & Privacy Foundations for Large Language Models (SPF-LLM)",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=SyvPasmTyg"
+      }
+    ]
+  },
+  {
     "year": "2026",
     "title": "ViewSAM: Learning View-aware Semantics for Weakly Supervised Cross-view Referring Multi-Object Tracking",
     "authors": [
