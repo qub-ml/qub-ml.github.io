@@ -1,6 +1,70 @@
 [
   {
     "year": "2027",
+    "title": "Label Provenance Learning: Modeling Where Noisy Labels Come From",
+    "authors": [
+      "Chen Feng",
+      "J. Ge",
+      "X. Zhang",
+      "Z. Sun",
+      "Y. Hou",
+      "X. Qian",
+      "Y. Qin",
+      "S. T. Mai",
+      "G. Tzimiropoulos",
+      "I. Patras",
+      "N. Sebe"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR), 2027",
+    "note": "First author",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=YDgH69Voak"
+      }
+    ]
+  },
+  {
+    "year": "2027",
+    "title": "The Answer Is Not the State: Trajectory-Level Corrigibility in Diffusion Language Models",
+    "authors": [
+      "J. Liao",
+      "W. Li",
+      "Chen Feng",
+      "Y. Hou"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR), 2027",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=MxaVFeHwPw"
+      }
+    ]
+  },
+  {
+    "year": "2027",
+    "title": "HIVE-AD: Adaptive Multilevel Feature Fusion for Training-Free Few-Shot Industrial Anomaly Detection",
+    "authors": [
+      "B. Shi",
+      "Z. Cai",
+      "Y. Qin",
+      "Chen Feng",
+      "B. Li",
+      "Q. Wang",
+      "G. Jin",
+      "P. Zhang",
+      "X. Tao"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR), 2027",
+    "links": [
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=L2sohbHEm9"
+      }
+    ]
+  },
+  {
+    "year": "2027",
     "title": "One Source, Many Traces: Source-Level Unlearning for Evolving LLM Agent Memory",
     "authors": [
       "Z. Li",
