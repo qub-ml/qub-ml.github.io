@@ -1,0 +1,68 @@
+{
+  "members": [
+    {
+      "name": "Tadiyos Hailemichael Mamo",
+      "role": "PhD Student",
+      "role_note": "as 2nd supervisor",
+      "joined": "2025",
+      "previous": "University of Electronic Science and Technology of China",
+      "research": "Causal representation learning",
+      "url": "https://www.tadiyos.com"
+    },
+    {
+      "name": "Zhengli Shi",
+      "role": "PhD Student",
+      "joined": "2026",
+      "previous": "Xi'an Jiaotong University",
+      "research": "Safety and reliability of large language and multimodal models"
+    },
+    {
+      "name": "Zihan Xu",
+      "role": "PhD Student",
+      "joined": "2026",
+      "previous": "University of Bristol",
+      "research": "Foundation models for multimodal data"
+    },
+    {
+      "name": "Yan Han",
+      "role": "Visiting Student",
+      "joined": "2026",
+      "previous": "Northeastern University (China)",
+      "research": "Robust learning for medical imaging"
+    },
+    {
+      "name": "Haimei Lu",
+      "role": "Visiting Student",
+      "joined": "2026",
+      "previous": "South China University of Technology",
+      "research": "Low-level vision with large models"
+    }
+  ],
+  "collaborators": [
+    {
+      "name": "Prof. Ioannis Patras",
+      "affiliation": "Queen Mary University of London",
+      "url": "https://scholar.google.com/citations?hl=en&user=OBYLxRkAAAAJ"
+    },
+    {
+      "name": "Dr. Georgios Tzimiropoulos",
+      "affiliation": "Queen Mary University of London and Samsung AI Center",
+      "url": "https://scholar.google.com/citations?hl=en&user=D4JkWxf-8fwC"
+    },
+    {
+      "name": "Prof. Miguel Rodrigues",
+      "affiliation": "University College London",
+      "url": "https://scholar.google.com/citations?hl=en&user=Fmjz3bYAAAAJ"
+    },
+    {
+      "name": "Prof. Nicu Sebe",
+      "affiliation": "University of Trento",
+      "url": "https://scholar.google.com/citations?user=stFCYOAAAAAJ&hl=en&oi=ao"
+    },
+    {
+      "name": "Prof. Çiğdem Gündüz Demir",
+      "affiliation": "Koç University, KUIS AI Center",
+      "url": "https://scholar.google.com/citations?hl=en&user=d1I0jcAAAAAJ"
+    }
+  ]
+}

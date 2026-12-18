@@ -22,6 +22,21 @@
         "label": "OpenReview",
         "url": "https://openreview.net/forum?id=YDgH69Voak"
       }
+    ],
+    "selected": true,
+    "badge": "ICLR 2027",
+    "authors_full": [
+      "Chen Feng",
+      "Jiawei Ge",
+      "Xueyi Zhang",
+      "Zhonglin Sun",
+      "Yuchao Hou",
+      "Xinyuan Qian",
+      "Yanjun Qin",
+      "Son Thai Mai",
+      "Georgios Tzimiropoulos",
+      "Ioannis Patras",
+      "Nicu Sebe"
     ]
   },
   {
@@ -142,7 +157,23 @@
       "I. Patras"
     ],
     "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026",
-    "links": []
+    "links": [],
+    "selected": true,
+    "badge": "NeurIPS 2026",
+    "authors_full": [
+      "Jiawei Ge",
+      "Xintian Zhang",
+      "Jiuxin Cao",
+      "Bo Liu",
+      "Fabian Deuser",
+      "Chang Liu",
+      "Wenkang Gong",
+      "Siyou Li",
+      "Juexi Shao",
+      "Wenqing Wu",
+      "Chen Feng",
+      "Ioannis Patras"
+    ]
   },
   {
     "year": "2026",
@@ -160,6 +191,15 @@
         "label": "DOI",
         "url": "https://doi.org/10.1016/j.artmed.2026.103547"
       }
+    ],
+    "selected": true,
+    "badge": "AIIM 2026",
+    "authors_full": [
+      "Tadiyos Hailemichael Mamo",
+      "Mohammed Hasanuzzaman",
+      "Hui Wang",
+      "Chen Feng",
+      "Pietro Lio"
     ]
   },
   {
@@ -182,6 +222,18 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2603.12997"
       }
+    ],
+    "selected": true,
+    "badge": "CVPR 2026",
+    "authors_full": [
+      "Chen Feng",
+      "Zhuo Zhi",
+      "Zhao Huang",
+      "Jiawei Ge",
+      "Ling Xiao",
+      "Nicu Sebe",
+      "Georgios Tzimiropoulos",
+      "Ioannis Patras"
     ]
   },
   {
@@ -200,7 +252,20 @@
       {
         "label": "OpenReview",
         "url": "https://openreview.net/forum?id=hEhxreaLdU"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.20913"
       }
+    ],
+    "selected": true,
+    "badge": "ICLR 2026",
+    "authors_full": [
+      "Chen Feng",
+      "Minghe Shen",
+      "Ananth Balashankar",
+      "Carsten Gerner-Beuerle",
+      "Miguel R. D. Rodrigues"
     ]
   },
   {
@@ -261,6 +326,15 @@
         "label": "DOI",
         "url": "https://doi.org/10.1145/3746027.3755040"
       }
+    ],
+    "selected": true,
+    "badge": "ACM MM 2025",
+    "authors_full": [
+      "Chen Feng",
+      "Nicu Sebe",
+      "Georgios Tzimiropoulos",
+      "Miguel R. D. Rodrigues",
+      "Ioannis Patras"
     ]
   },
   {
@@ -305,7 +379,22 @@
       {
         "label": "DOI",
         "url": "https://doi.org/10.1609/aaai.v39i3.32300"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2402.02629"
       }
+    ],
+    "selected": true,
+    "badge": "AAAI 2025",
+    "badge_tag": "Oral",
+    "authors_full": [
+      "Chen Feng",
+      "Ziquan Liu",
+      "Zhuo Zhi",
+      "Ilija Bogunovic",
+      "Carsten Gerner-Beuerle",
+      "Miguel R. D. Rodrigues"
     ]
   },
   {
@@ -323,6 +412,13 @@
         "label": "DOI",
         "url": "https://doi.org/10.1109/TCSVT.2024.3426994"
       }
+    ],
+    "selected": true,
+    "badge": "IEEE TCSVT 2024",
+    "authors_full": [
+      "Chen Feng",
+      "Georgios Tzimiropoulos",
+      "Ioannis Patras"
     ]
   },
   {
@@ -339,7 +435,22 @@
       {
         "label": "DOI",
         "url": "https://doi.org/10.1145/3664647.3680664"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2408.10012"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/MrChenFeng/CLIPCleaner_ACMMM2024"
       }
+    ],
+    "selected": true,
+    "badge": "ACM MM 2024",
+    "authors_full": [
+      "Chen Feng",
+      "Georgios Tzimiropoulos",
+      "Ioannis Patras"
     ]
   },
   {
@@ -356,7 +467,23 @@
       {
         "label": "DOI",
         "url": "https://doi.org/10.1109/CVPR52733.2024.00162"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2403.08161"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/szlbiubiubiu/LAFS_CVPR2024"
       }
+    ],
+    "selected": true,
+    "badge": "CVPR 2024",
+    "authors_full": [
+      "Zhonglin Sun",
+      "Chen Feng",
+      "Ioannis Patras",
+      "Georgios Tzimiropoulos"
     ]
   },
   {
@@ -388,7 +515,25 @@
       {
         "label": "DOI",
         "url": "https://doi.org/10.1109/CVPR52729.2023.01907"
+      },
+      {
+        "label": "Open Access",
+        "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Feng_MaskCon_Masked_Contrastive_Learning_for_Coarse-Labelled_Dataset_CVPR_2023_paper.html"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/MrChenFeng/MaskCon_CVPR2023"
+      },
+      {
+        "label": "Video",
+        "url": "https://www.youtube.com/watch?v=V4is0vAYNOw"
       }
+    ],
+    "selected": true,
+    "badge": "CVPR 2023",
+    "authors_full": [
+      "Chen Feng",
+      "Ioannis Patras"
     ]
   },
   {

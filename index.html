@@ -80,12 +80,14 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css?v=20261022">
+    <link rel="stylesheet" href="css/tokens.css?v=70cb34714a">
+    <link rel="stylesheet" href="css/style.css?v=70cb34714a">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- header:start -->
     <header class="site-header">
         <div class="nav-container">
             <a href="index.html" class="logo">QUB <span>ML Lab</span><small>since 2025.09</small></a>
@@ -103,6 +105,7 @@
             </nav>
         </div>
     </header>
+    <!-- header:end -->
 
     <main id="main-content">
         <section class="hero">
@@ -116,10 +119,7 @@
                 </div>
             </div>
             <div class="hero-visual">
-                <picture>
-                    <source srcset="assets/research-map.webp" type="image/webp">
-                    <img src="assets/research-map.png" width="960" height="720" fetchpriority="high" decoding="async" alt="Abstract network visualization of clean and noisy information streams">
-                </picture>
+                <img src="assets/research-map.svg" width="960" height="720" fetchpriority="high" decoding="async" alt="Two classes of data points separated by a decision boundary with a certified margin; a few points carry noisy labels, and a group of open-set samples lies apart">
             </div>
         </section>
 
@@ -144,6 +144,7 @@
 
         <section class="section" aria-labelledby="latest-news">
             <h2 id="latest-news" class="page-title">Latest News</h2>
+            <!-- news:start -->
             <ul class="news-list">
                 <li>
                     <span class="news-date">Dec 2026</span>
@@ -177,57 +178,65 @@
                     <span class="news-date">Oct 2026</span>
                     <span>AGraphHF, led by PhD student Tadiyos Hailemichael Mamo, was published in <em>Artificial Intelligence in Medicine</em>.</span>
                 </li>
-                <li>
-                    <span class="news-date">Oct 2026</span>
-                    <span>The lab received Crucible pump-priming funding for TRUST-H<sub>2</sub>, together with 10,000 GPU hours each on the UKRI AI Research Resource (Zenith) and Isambard-AI.</span>
-                </li>
-                <li>
-                    <span class="news-date">Oct 2026</span>
-                    <span>Dr. Feng joined <em>IEEE Computational Intelligence Letters</em> as an Associate Editor and became a Fellow of the Higher Education Academy.</span>
-                </li>
-                <li>
-                    <span class="news-date">Sep 2026</span>
-                    <span>ViewSAM, on weakly supervised cross-view referring multi-object tracking, was accepted to NeurIPS 2026.</span>
-                </li>
-                <li>
-                    <span class="news-date">Sep 2026</span>
-                    <span>Zhengli Shi and Zihan Xu joined the lab as PhD students, working on multimodal safety and on foundation models for multimodal data.</span>
-                </li>
-                <li>
-                    <span class="news-date">Aug 2026</span>
-                    <span>Dr. Feng is co-organising the NeurIPS 2026 Workshop on Embodied and Safe-Assured Robotic Systems.</span>
-                </li>
-                <li>
-                    <span class="news-date">Jul 2026</span>
-                    <span>Dr. Feng concluded a research visit to the KUIS AI Center at Koç University, hosted by Prof. Çiğdem Gündüz Demir, running from May to July 2026.</span>
-                </li>
-                <li>
-                    <span class="news-date">Jun 2026</span>
-                    <span>&ldquo;Deconstructing the Failure of Ideal Noise Correction&rdquo; was presented at CVPR 2026.</span>
-                </li>
-                <li>
-                    <span class="news-date">Mar 2026</span>
-                    <span>Dr. Feng received the Journal of Cybersecurity and Privacy Travel Award.</span>
-                </li>
-                <li>
-                    <span class="news-date">Feb 2026</span>
-                    <span>Two first-author papers were accepted to ICLR 2026 and CVPR 2026.</span>
-                </li>
-                <li>
-                    <span class="news-date">Oct 2025</span>
-                    <span>Two papers were accepted to ACM MM 2025, including work on open-set label noise.</span>
-                </li>
-                <li>
-                    <span class="news-date">Feb 2025</span>
-                    <span>PROSAC was accepted by AAAI 2025 as an oral presentation.</span>
-                </li>
             </ul>
+            <details class="news-archive">
+                <summary>Earlier news (11)</summary>
+                <ul class="news-list">
+                    <li>
+                        <span class="news-date">Oct 2026</span>
+                        <span>The lab received Crucible pump-priming funding for TRUST-H<sub>2</sub>, together with 10,000 GPU hours each on the UKRI AI Research Resource (Zenith) and Isambard-AI.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Oct 2026</span>
+                        <span>Dr. Feng joined <em>IEEE Computational Intelligence Letters</em> as an Associate Editor and became a Fellow of the Higher Education Academy.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Sep 2026</span>
+                        <span>ViewSAM, on weakly supervised cross-view referring multi-object tracking, was accepted to NeurIPS 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Sep 2026</span>
+                        <span>Zhengli Shi and Zihan Xu joined the lab as PhD students, working on multimodal safety and on foundation models for multimodal data.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Aug 2026</span>
+                        <span>Dr. Feng is co-organising the NeurIPS 2026 Workshop on Embodied and Safe-Assured Robotic Systems.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Jul 2026</span>
+                        <span>Dr. Feng concluded a research visit to the KUIS AI Center at Koç University, hosted by Prof. Çiğdem Gündüz Demir, running from May to July 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Jun 2026</span>
+                        <span>&ldquo;Deconstructing the Failure of Ideal Noise Correction&rdquo; was presented at CVPR 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Feb 2026</span>
+                        <span>Dr. Feng received the Journal of Cybersecurity and Privacy Travel Award.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Feb 2026</span>
+                        <span>Two first-author papers were accepted to ICLR 2026 and CVPR 2026.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Jul 2025</span>
+                        <span>Two papers were accepted to ACM MM 2025, including work on open-set label noise.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Dec 2024</span>
+                        <span>PROSAC was accepted by AAAI 2025 as an oral presentation.</span>
+                    </li>
+                </ul>
+            </details>
+            <!-- news:end -->
         </section>
     </main>
 
+    <!-- footer:start -->
     <footer class="site-footer">
         <p>&copy; 2026 QUB ML Lab. Directed by Dr. Chen Feng.</p>
     </footer>
+    <!-- footer:end -->
     <script src="js/site.js"></script>
 </body>
 </html>

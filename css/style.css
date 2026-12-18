@@ -1,18 +1,4 @@
-/* QUB ML Lab shared styles */
-:root {
-    --qub-red: #d6004f;
-    --qub-red-dark: #a9003d;
-    --ink: #2d2f33;
-    --muted: #646b73;
-    --line: #e3e7eb;
-    --paper: #ffffff;
-    --soft: #f5f7f9;
-    --soft-red: #fff1f5;
-    --blue: #315f8c;
-    --green: #357766;
-    --shadow: 0 18px 45px rgba(28, 35, 43, 0.08);
-    --shadow-soft: 0 12px 28px rgba(28, 35, 43, 0.06);
-}
+/* QUB ML Lab styles. Design tokens (colours, type scale, radii) live in tokens.css. */
 
 * {
     box-sizing: border-box;
@@ -28,7 +14,7 @@ body {
     background:
         linear-gradient(180deg, rgba(245, 247, 249, 0.62) 0, rgba(255, 255, 255, 0) 220px),
         var(--paper);
-    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: var(--font-sans);
     font-size: 15.5px;
     line-height: 1.62;
 }
@@ -83,7 +69,7 @@ img {
     justify-content: center;
     flex-direction: column;
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: var(--radius);
     background: #fff;
     color: var(--ink);
     cursor: pointer;
@@ -100,7 +86,7 @@ img {
     display: block;
     width: 18px;
     height: 2px;
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     background: currentColor;
     transition: opacity 0.12s ease;
 }
@@ -134,8 +120,8 @@ img {
     align-items: baseline;
     gap: 8px;
     color: var(--ink);
-    font-size: 1.28rem;
-    font-weight: 800;
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
     letter-spacing: 0;
     white-space: nowrap;
 }
@@ -146,7 +132,7 @@ img {
 
 .logo small {
     color: var(--muted);
-    font-size: 0.64rem;
+    font-size: var(--fs-2xs);
     font-weight: 700;
     letter-spacing: 0;
 }
@@ -161,7 +147,7 @@ img {
 
 .nav-links a {
     color: var(--ink);
-    font-size: 0.9rem;
+    font-size: var(--fs-sm);
     font-weight: 700;
     line-height: 1.2;
 }
@@ -196,9 +182,9 @@ main {
     padding-bottom: 18px;
     border-bottom: 1px solid var(--line);
     color: var(--ink);
-    font-size: 2.42rem;
+    font-size: var(--fs-2xl);
     line-height: 1.16;
-    font-weight: 800;
+    font-weight: var(--fw-bold);
     letter-spacing: 0;
 }
 
@@ -206,14 +192,14 @@ main {
     max-width: 860px;
     margin: 0 0 32px;
     color: var(--muted);
-    font-size: 1.04rem;
+    font-size: var(--fs-md);
 }
 
 .eyebrow {
     margin: 0 0 14px;
     color: var(--qub-red);
-    font-size: 0.78rem;
-    font-weight: 800;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -231,9 +217,9 @@ main {
     min-height: 44px;
     align-items: center;
     justify-content: center;
-    border-radius: 7px;
+    border-radius: var(--radius);
     padding: 0 18px;
-    font-weight: 800;
+    font-weight: var(--fw-bold);
     line-height: 1;
 }
 
@@ -278,9 +264,9 @@ main {
     max-width: 780px;
     margin: 0 0 16px;
     color: var(--ink);
-    font-size: 3.28rem;
+    font-size: var(--fs-4xl);
     line-height: 1.05;
-    font-weight: 800;
+    font-weight: var(--fw-bold);
     letter-spacing: 0;
 }
 
@@ -290,13 +276,13 @@ main {
 
 .hero-copy .lead {
     margin-bottom: 24px;
-    font-size: 1.02rem;
+    font-size: var(--fs-base);
 }
 
 .hero-visual {
     overflow: hidden;
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: var(--radius);
     background: var(--soft);
     box-shadow: var(--shadow);
     transform: translateZ(0);
@@ -325,7 +311,7 @@ main {
 
 .news-date {
     color: var(--qub-red);
-    font-weight: 800;
+    font-weight: var(--fw-bold);
 }
 
 .focus-grid {
@@ -349,7 +335,7 @@ main {
 
 .focus-item h3 {
     margin: 0 0 8px;
-    font-size: 1.08rem;
+    font-size: var(--fs-md);
     line-height: 1.25;
 }
 
@@ -371,7 +357,7 @@ main {
 .join-box,
 .member-card {
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: var(--radius);
     background: #fff;
     box-shadow: 0 1px 0 rgba(28, 35, 43, 0.02);
 }
@@ -389,7 +375,7 @@ main {
 .member-card h3 {
     margin: 0 0 12px;
     line-height: 1.25;
-    font-size: 1.16rem;
+    font-size: var(--fs-md);
 }
 
 .card h3 a,
@@ -434,11 +420,11 @@ main {
     min-height: 30px;
     align-items: center;
     border: 1px solid var(--line);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     padding: 0 12px;
     background: var(--soft);
     color: var(--muted);
-    font-size: 0.82rem;
+    font-size: var(--fs-xs);
     line-height: 1;
 }
 
@@ -454,7 +440,7 @@ main {
     width: 220px;
     height: 220px;
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: var(--radius);
     object-fit: cover;
     object-position: 50% 32%;
     box-shadow: var(--shadow);
@@ -462,14 +448,14 @@ main {
 
 .profile h2 {
     margin: 0 0 6px;
-    font-size: 1.88rem;
+    font-size: var(--fs-xl);
     line-height: 1.2;
 }
 
 .profile-role {
     margin: 0 0 18px;
     color: var(--qub-red);
-    font-size: 1.02rem;
+    font-size: var(--fs-base);
     font-weight: 700;
 }
 
@@ -484,8 +470,8 @@ main {
 .member-status {
     margin-bottom: 8px;
     color: var(--qub-red);
-    font-size: 0.78rem;
-    font-weight: 800;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
     letter-spacing: 0.06em;
     text-transform: uppercase;
 }
@@ -503,8 +489,8 @@ main {
 
 .member-details dt {
     color: var(--ink);
-    font-size: 0.76rem;
-    font-weight: 800;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
     letter-spacing: 0.05em;
     line-height: 1.2;
     text-transform: uppercase;
@@ -548,7 +534,7 @@ main {
     margin: 48px 0 18px;
     padding-bottom: 10px;
     border-bottom: 2px solid var(--line);
-    font-size: 1.45rem;
+    font-size: var(--fs-lg);
 }
 
 .pub-item {
@@ -559,13 +545,13 @@ main {
 .pub-title {
     margin-bottom: 6px;
     color: var(--ink);
-    font-weight: 800;
+    font-weight: var(--fw-bold);
 }
 
 .pub-authors,
 .pub-note {
     color: var(--muted);
-    font-size: 0.92rem;
+    font-size: var(--fs-sm);
 }
 
 .pub-links {
@@ -580,10 +566,10 @@ main {
     min-height: 32px;
     align-items: center;
     border: 1px solid var(--qub-red);
-    border-radius: 6px;
+    border-radius: var(--radius);
     padding: 0 10px;
-    font-size: 0.82rem;
-    font-weight: 800;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
 }
 
 .pub-empty {
@@ -618,7 +604,7 @@ main {
     margin: 34px 0;
     padding: 22px 24px;
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: var(--radius);
     background: var(--soft-red);
 }
 
@@ -633,7 +619,7 @@ main {
 .phd-enquiry-notice h2 {
     margin: 0 0 14px;
     color: var(--qub-red-dark);
-    font-size: 1.35rem;
+    font-size: var(--fs-lg);
     line-height: 1.3;
 }
 
@@ -649,7 +635,7 @@ main {
 
 .phd-enquiry-notice li::marker {
     color: var(--qub-red-dark);
-    font-weight: 800;
+    font-weight: var(--fw-bold);
 }
 
 .site-footer {
@@ -657,7 +643,7 @@ main {
     padding: 28px 24px;
     color: var(--muted);
     text-align: center;
-    font-size: 0.88rem;
+    font-size: var(--fs-sm);
 }
 
 @media (hover: hover) {
@@ -699,7 +685,7 @@ main {
     }
 
     .hero h1 {
-        font-size: 2.56rem;
+        font-size: var(--fs-3xl);
     }
 
     .cards-grid,
@@ -740,7 +726,7 @@ main {
         gap: 2px;
         padding: 8px;
         border: 1px solid var(--line);
-        border-radius: 8px;
+        border-radius: var(--radius);
         background: #fff;
         box-shadow: var(--shadow);
         visibility: hidden;
@@ -760,7 +746,7 @@ main {
         display: flex;
         min-height: 42px;
         align-items: center;
-        border-radius: 6px;
+        border-radius: var(--radius);
         padding: 0 12px;
     }
 
@@ -783,27 +769,27 @@ main {
     }
 
     .logo {
-        font-size: 1.14rem;
+        font-size: var(--fs-md);
         flex-wrap: wrap;
         gap: 4px 7px;
     }
 
     .logo small {
-        font-size: 0.6rem;
+        font-size: var(--fs-2xs);
     }
 
     .nav-links a {
-        font-size: 0.86rem;
+        font-size: var(--fs-sm);
     }
 
     .hero h1,
     .page-title {
-        font-size: 2.08rem;
+        font-size: var(--fs-2xl);
     }
 
     .hero-copy .lead,
     .lead {
-        font-size: 0.96rem;
+        font-size: var(--fs-base);
     }
 
     .section {
@@ -840,9 +826,9 @@ main {
     left: 8px;
     padding: 10px 16px;
     border: 1px solid var(--qub-red);
-    border-radius: 7px;
+    border-radius: var(--radius);
     background: #fff;
-    font-weight: 800;
+    font-weight: var(--fw-bold);
     transform: translateY(-150%);
     transition: transform 0.18s ease;
 }
@@ -866,7 +852,7 @@ main {
     display: inline-block;
     margin: 8px 0;
     border: 1px solid var(--line);
-    border-radius: 6px;
+    border-radius: var(--radius);
     padding: 6px 10px;
     background: #fff;
     color: var(--qub-red-dark);
@@ -895,4 +881,112 @@ main {
     .button-secondary:hover {
         transform: none;
     }
+}
+
+/* Collapsed older news */
+.news-archive {
+    margin-top: 18px;
+}
+
+.news-archive summary {
+    display: inline-block;
+    cursor: pointer;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+    color: var(--qub-red);
+    font-weight: 700;
+    list-style: none;
+}
+
+.news-archive summary::-webkit-details-marker {
+    display: none;
+}
+
+.news-archive summary:hover,
+.news-archive summary:focus-visible {
+    border-color: var(--qub-red);
+}
+
+.news-archive[open] summary {
+    margin-bottom: 6px;
+}
+
+/* Representative papers inside research cards */
+.paper-list-title {
+    margin: 0 0 8px;
+    font-size: var(--fs-xs);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.paper-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.paper-list li {
+    padding: 6px 0;
+    border-top: 1px solid var(--line);
+    line-height: 1.4;
+}
+
+.paper-list span {
+    display: block;
+    font-size: var(--fs-sm);
+    color: var(--muted);
+}
+
+/* Avatars (initials until photos are available) */
+.avatar {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--soft-red);
+    color: var(--qub-red);
+    font-weight: var(--fw-bold);
+    letter-spacing: 0.02em;
+}
+
+.avatar-blue {
+    background: #eef3f8;
+    color: var(--blue);
+}
+
+.avatar-photo {
+    display: block;
+    object-fit: cover;
+    object-position: 50% 30%;
+    border: 1px solid var(--line);
+}
+
+.member-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.member-head .member-status {
+    margin-bottom: 4px;
+}
+
+.member-head h3 {
+    margin: 0;
+}
+
+/* Display typeface for headings and the wordmark */
+h1,
+h2,
+h3,
+.logo,
+.page-title,
+.pub-year {
+    font-family: var(--font-display);
+    letter-spacing: -0.005em;
 }

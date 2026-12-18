@@ -1,0 +1,244 @@
+[
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "Co-organizing the <a href=\"https://icme2027-tmi.github.io/\" target=\"_blank\" class=\"text-link\">ICME 2027 Special Session on Trustworthy Multimodal Intelligence</a> (Xiamen, July 2027). Paper deadline: 30 December 2026 (AoE).",
+      "zh": "组织 <a href=\"https://icme2027-tmi.github.io/\" target=\"_blank\" class=\"text-link\">ICME 2027 可信多模态智能专题</a>（2027 年 7 月，厦门），投稿截止 2026 年 12 月 30 日（AoE）。"
+    },
+    "lab": "Dr. Feng is co-organizing the <a href=\"https://icme2027-tmi.github.io/\">ICME 2027 Special Session on Trustworthy Multimodal Intelligence</a> (Xiamen, July 2027). Papers are due 30 December 2026 (AoE)."
+  },
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "Selected for the <b>OIST Visiting Scholars Program</b> (Okinawa, Japan) and awarded a <b>Short Term Grant</b> from the University of Bayreuth Centre of International Excellence &ldquo;Alexander von Humboldt&rdquo; (Germany). Research visits planned for 2027.",
+      "zh": "入选<b>日本冲绳科学技术大学院大学（OIST）访问学者项目</b>，并获德国拜罗伊特大学“亚历山大·冯·洪堡”国际卓越中心<b>短期访问资助</b>（Short Term Grant），将于 2027 年前往访问。"
+    },
+    "lab": "Dr. Feng was selected for the OIST Visiting Scholars Program (Okinawa, Japan) and awarded a Short Term Grant from the University of Bayreuth Centre of International Excellence &ldquo;Alexander von Humboldt&rdquo; (Germany), supporting research visits in 2027."
+  },
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "🎉 Three papers accepted to <b>ICLR 2027</b>: <a href=\"https://openreview.net/forum?id=YDgH69Voak\" target=\"_blank\" class=\"text-link\">Label Provenance Learning</a> (where noisy labels come from), <a href=\"https://openreview.net/forum?id=MxaVFeHwPw\" target=\"_blank\" class=\"text-link\">The Answer Is Not the State</a> (corrigibility in diffusion language models), and <a href=\"https://openreview.net/forum?id=L2sohbHEm9\" target=\"_blank\" class=\"text-link\">HIVE-AD</a> (few-shot industrial anomaly detection).",
+      "zh": "🎉 三篇论文被 <b>ICLR 2027</b> 接收：<a href=\"https://openreview.net/forum?id=YDgH69Voak\" target=\"_blank\" class=\"text-link\">Label Provenance Learning</a>（噪声标签来源建模）、<a href=\"https://openreview.net/forum?id=MxaVFeHwPw\" target=\"_blank\" class=\"text-link\">The Answer Is Not the State</a>（扩散语言模型的可纠正性）与 <a href=\"https://openreview.net/forum?id=L2sohbHEm9\" target=\"_blank\" class=\"text-link\">HIVE-AD</a>（少样本工业异常检测）。"
+    },
+    "lab": "Three papers with lab involvement were accepted to ICLR 2027: &ldquo;Label Provenance Learning&rdquo;, on modeling where noisy labels come from; &ldquo;The Answer Is Not the State&rdquo;, on corrigibility in diffusion language models; and HIVE-AD, on training-free few-shot industrial anomaly detection."
+  },
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "Serving as an Area Chair for ACM Multimedia 2027.",
+      "zh": "担任 ACM Multimedia 2027 领域主席（Area Chair）。"
+    },
+    "lab": "Dr. Feng will serve as an Area Chair for ACM Multimedia 2027."
+  },
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "<a href=\"https://openreview.net/forum?id=SyvPasmTyg\" target=\"_blank\" class=\"text-link\">RouteTrace</a>, on membership inference in Mixture-of-Experts models, accepted to the <a href=\"https://spf-llm-2026.github.io/spf-llm-workshop.github.io/\" target=\"_blank\" class=\"text-link\">AAAI 2027 Workshop on Security &amp; Privacy Foundations for LLMs (SPF-LLM)</a>.",
+      "zh": "<a href=\"https://openreview.net/forum?id=SyvPasmTyg\" target=\"_blank\" class=\"text-link\">RouteTrace</a>（混合专家模型中的成员推断攻击）被 <a href=\"https://spf-llm-2026.github.io/spf-llm-workshop.github.io/\" target=\"_blank\" class=\"text-link\">AAAI 2027 大模型安全与隐私基础研讨会（SPF-LLM）</a>接收。"
+    },
+    "lab": "RouteTrace, on membership inference from routed update traces in Mixture-of-Experts models, was accepted to the AAAI 2027 Workshop on Security &amp; Privacy Foundations for Large Language Models (SPF-LLM)."
+  },
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "🎉 Two papers accepted to <b>AAAI 2027</b>: <a href=\"https://openreview.net/forum?id=ypRKD4IGpX\" target=\"_blank\" class=\"text-link\">One Source, Many Traces</a> (source-level unlearning for LLM agent memory) and <a href=\"https://openreview.net/forum?id=2P8UcXGUbL\" target=\"_blank\" class=\"text-link\">ManiTrace</a> (manipulated activity localization).",
+      "zh": "🎉 两篇论文被 <b>AAAI 2027</b> 接收：<a href=\"https://openreview.net/forum?id=ypRKD4IGpX\" target=\"_blank\" class=\"text-link\">One Source, Many Traces</a>（面向 LLM 智能体记忆的源级遗忘）与 <a href=\"https://openreview.net/forum?id=2P8UcXGUbL\" target=\"_blank\" class=\"text-link\">ManiTrace</a>（篡改行为定位）。"
+    },
+    "lab": "Two papers with lab involvement were accepted to AAAI 2027: &ldquo;One Source, Many Traces&rdquo;, on source-level unlearning for evolving LLM agent memory, and ManiTrace, on localizing manipulated activities in video."
+  },
+  {
+    "date": "2026-12",
+    "personal": {
+      "en": "Awarded a Royal Society–NSFC International Exchange grant (PI) with the Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences.",
+      "zh": "获英国皇家学会—国家自然科学基金委国际交流项目资助（主持），合作单位为中国科学院深圳先进技术研究院。"
+    },
+    "lab": "Dr. Feng was awarded a Royal Society&ndash;NSFC International Exchange grant with the Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences."
+  },
+  {
+    "date": "2026-10",
+    "personal": {
+      "en": "AGraphHF accepted to <a href=\"https://doi.org/10.1016/j.artmed.2026.103547\" target=\"_blank\" class=\"text-link\">Artificial Intelligence in Medicine</a>.",
+      "zh": "AGraphHF 被 <a href=\"https://doi.org/10.1016/j.artmed.2026.103547\" target=\"_blank\" class=\"text-link\">Artificial Intelligence in Medicine</a> 录用。"
+    },
+    "lab": "AGraphHF, led by PhD student Tadiyos Hailemichael Mamo, was published in <em>Artificial Intelligence in Medicine</em>."
+  },
+  {
+    "date": "2026-10",
+    "personal": {
+      "en": "Awarded Crucible Pump-Priming funding (TRUST-H₂), plus 20,000 GPU hours on the UKRI AI Research Resource (Zenith and Isambard-AI).",
+      "zh": "获 Crucible Pump-Priming 种子基金（TRUST-H₂），并获 UKRI AI Research Resource（Zenith 与 Isambard-AI）共 20,000 GPU 小时算力。"
+    },
+    "lab": "The lab received Crucible pump-priming funding for TRUST-H<sub>2</sub>, together with 10,000 GPU hours each on the UKRI AI Research Resource (Zenith) and Isambard-AI."
+  },
+  {
+    "date": "2026-10",
+    "personal": {
+      "en": "Appointed Associate Editor of <a href=\"https://cis.ieee.org/publications/ieee-computational-intelligence-letters\" target=\"_blank\" class=\"text-link\">IEEE Computational Intelligence Letters</a> (IEEE CIS).",
+      "zh": "出任 <a href=\"https://cis.ieee.org/publications/ieee-computational-intelligence-letters\" target=\"_blank\" class=\"text-link\">IEEE Computational Intelligence Letters</a>（IEEE CIS）编委（Associate Editor）。"
+    },
+    "lab": "Dr. Feng joined <em>IEEE Computational Intelligence Letters</em> as an Associate Editor and became a Fellow of the Higher Education Academy."
+  },
+  {
+    "date": "2026-10",
+    "personal": {
+      "en": "Awarded Fellowship of the Higher Education Academy (FHEA), Advance HE.",
+      "zh": "获英国高等教育学会会员资格（FHEA，Advance HE）。"
+    }
+  },
+  {
+    "date": "2026-09",
+    "personal": {
+      "en": "🎉 ViewSAM accepted to NeurIPS 2026.",
+      "zh": "🎉 ViewSAM 被 NeurIPS 2026 录用。"
+    },
+    "lab": "ViewSAM, on weakly supervised cross-view referring multi-object tracking, was accepted to NeurIPS 2026."
+  },
+  {
+    "date": "2026-09",
+    "lab": "Zhengli Shi and Zihan Xu joined the lab as PhD students, working on multimodal safety and on foundation models for multimodal data."
+  },
+  {
+    "date": "2026-08",
+    "personal": {
+      "en": "Co-chairing the <a href=\"https://icassp2027-ss-ai-safety.github.io/\" target=\"_blank\" class=\"text-link\">ICASSP 2027 Special Session on Security and Trustworthiness of AI</a>, and the NeurIPS 2026 Workshop on Embodied and Safe-Assured Robotic Systems.",
+      "zh": "担任 <a href=\"https://icassp2027-ss-ai-safety.github.io/\" target=\"_blank\" class=\"text-link\">ICASSP 2027 AI 安全与可信性专题</a>与 NeurIPS 2026 Embodied and Safe-Assured Robotic Systems 研讨会共同主席。"
+    },
+    "lab": "Dr. Feng is co-organising the NeurIPS 2026 Workshop on Embodied and Safe-Assured Robotic Systems."
+  },
+  {
+    "date": "2026-07",
+    "personal": {
+      "en": "Completed a visiting research stay at Koç University, <a href=\"https://ai.ku.edu.tr/\" target=\"_blank\" class=\"text-link\">KUIS AI Center</a> (May–Jul 2026), hosted by Prof. Çiğdem Gündüz Demir.",
+      "zh": "完成在土耳其科奇大学 <a href=\"https://ai.ku.edu.tr/\" target=\"_blank\" class=\"text-link\">KUIS AI 中心</a> 的访问研究（2026 年 5–7 月），合作者为 Çiğdem Gündüz Demir 教授。"
+    },
+    "lab": "Dr. Feng concluded a research visit to the KUIS AI Center at Koç University, hosted by Prof. Çiğdem Gündüz Demir, running from May to July 2026."
+  },
+  {
+    "date": "2026-06",
+    "lab": "&ldquo;Deconstructing the Failure of Ideal Noise Correction&rdquo; was presented at CVPR 2026."
+  },
+  {
+    "date": "2026-03",
+    "personal": {
+      "en": "Serving as Guest Editor for MDPI Electronics <a href=\"https://www.mdpi.com/journal/electronics/special_issues/NUH9HG1S4C\" target=\"_blank\" class=\"text-link\">Special Issue</a>.",
+      "zh": "担任 MDPI Electronics <a href=\"https://www.mdpi.com/journal/electronics/special_issues/NUH9HG1S4C\" target=\"_blank\" class=\"text-link\">特刊</a>客座主编。"
+    }
+  },
+  {
+    "date": "2026-02",
+    "personal": {
+      "en": "Awarded the <a href=\"https://www.mdpi.com/journal/jcp/awards/3512\" target=\"_blank\" class=\"text-link\">JCP Travel Award</a>.",
+      "zh": "荣获 <a href=\"https://www.mdpi.com/journal/jcp/awards/3512\" target=\"_blank\" class=\"text-link\">JCP Travel Award</a>。"
+    },
+    "lab": "Dr. Feng received the Journal of Cybersecurity and Privacy Travel Award."
+  },
+  {
+    "date": "2026-02",
+    "personal": {
+      "en": "🎉 One paper accepted to <b>CVPR 2026</b>.",
+      "zh": "🎉 一篇论文被 <b>CVPR 2026</b> 接收。"
+    },
+    "lab": "Two first-author papers were accepted to ICLR 2026 and CVPR 2026."
+  },
+  {
+    "date": "2026-01",
+    "personal": {
+      "en": "🎉 One paper accepted to <b>ICLR 2026</b>.",
+      "zh": "🎉 一篇论文被 <b>ICLR 2026</b> 接收。"
+    }
+  },
+  {
+    "date": "2025-11",
+    "personal": {
+      "en": "Selected as an <a href=\"https://www.daad.de/en/the-daad/postdocnet/fellows/fellows/\" target=\"_blank\" class=\"text-link\">AInet Fellow</a> by DAAD.",
+      "zh": "入选 DAAD <a href=\"https://www.daad.de/en/the-daad/postdocnet/fellows/fellows/\" target=\"_blank\" class=\"text-link\">AInet Fellow</a>。"
+    }
+  },
+  {
+    "date": "2025-09",
+    "personal": {
+      "en": "Joined Queen's University Belfast as a Lecturer.",
+      "zh": "正式加入 QUB 担任助理教授（Lecturer）。"
+    }
+  },
+  {
+    "date": "2025-07",
+    "personal": {
+      "en": "BMVA Symposium on AI Security was a resounding success. <a href=\"https://www.youtube.com/watch?v=FuFUERNFR9w&list=PLW8VWHVjepIszQtfq1N0UPfwVYwSxAgYL\" target=\"_blank\" class=\"text-link\">Watch Video</a>.",
+      "zh": "BMVA 人工智能安全研讨会圆满结束。 <a href=\"https://www.youtube.com/watch?v=FuFUERNFR9w&list=PLW8VWHVjepIszQtfq1N0UPfwVYwSxAgYL\" target=\"_blank\" class=\"text-link\">视频回放</a>。"
+    }
+  },
+  {
+    "date": "2025-07",
+    "personal": {
+      "en": "Two papers accepted to <b>ACM MM 2025</b>.",
+      "zh": "两篇论文被 <b>ACM MM 2025</b> 接收。"
+    },
+    "lab": "Two papers were accepted to ACM MM 2025, including work on open-set label noise."
+  },
+  {
+    "date": "2025-04",
+    "personal": {
+      "en": "Interviewed by <a href=\"https://aihub.org/2025/04/15/provably-safe-certification-for-machine-learning-models-under-adversarial-attacks-interview-with-chen-feng/\" target=\"_blank\" class=\"text-link\">AIhub</a> regarding recent research.",
+      "zh": "接受 <a href=\"https://aihub.org/2025/04/15/provably-safe-certification-for-machine-learning-models-under-adversarial-attacks-interview-with-chen-feng/\" target=\"_blank\" class=\"text-link\">AIhub</a> 专访。"
+    }
+  },
+  {
+    "date": "2025-02",
+    "personal": {
+      "en": "Attended AAAI'25 in Philadelphia for an oral presentation.",
+      "zh": "赴费城参加 AAAI'25 并作口头报告。"
+    }
+  },
+  {
+    "date": "2024-12",
+    "personal": {
+      "en": "Announced as Chair for <a href=\"https://www.bmva.org/meetings/25-07-16-AISecurity.html\" target=\"_blank\" class=\"text-link\">BMVA Symposium on AI Security</a>.",
+      "zh": "宣布担任 <a href=\"https://www.bmva.org/meetings/25-07-16-AISecurity.html\" target=\"_blank\" class=\"text-link\">BMVA AI 安全研讨会</a>主席。"
+    }
+  },
+  {
+    "date": "2024-12",
+    "personal": {
+      "en": "<a href=\"https://arxiv.org/abs/2402.02629\" target=\"_blank\" class=\"text-link\">PROSAC</a> accepted for <b>oral presentation</b> at AAAI'25!",
+      "zh": "<a href=\"https://arxiv.org/abs/2402.02629\" target=\"_blank\" class=\"text-link\">PROSAC</a> 被 AAAI'25 接收为 Oral！"
+    },
+    "lab": "PROSAC was accepted by AAAI 2025 as an oral presentation."
+  },
+  {
+    "date": "2024-07",
+    "personal": {
+      "en": "<a href=\"https://dl.acm.org/doi/10.1145/3664647.3680664\" target=\"_blank\" class=\"text-link\">CLIPCleaner</a> accepted to ACM MM'24!",
+      "zh": "<a href=\"https://dl.acm.org/doi/10.1145/3664647.3680664\" target=\"_blank\" class=\"text-link\">CLIPCleaner</a> 被 ACM MM'24 接收！"
+    }
+  },
+  {
+    "date": "2024-07",
+    "personal": {
+      "en": "<a href=\"https://ieeexplore.ieee.org/document/10594806\" target=\"_blank\" class=\"text-link\">NoiseBox</a> accepted to IEEE TCSVT!",
+      "zh": "<a href=\"https://ieeexplore.ieee.org/document/10594806\" target=\"_blank\" class=\"text-link\">NoiseBox</a> 被 IEEE TCSVT 接收！"
+    }
+  },
+  {
+    "date": "2024-05",
+    "personal": {
+      "en": "Defended PhD. Thanks to examiners: <a href=\"https://scholar.google.co.uk/citations?user=XR6C9BoAAAAJ&hl=en\" target=\"_blank\" class=\"text-link\">Dr. Qianni Zhang</a> & <a href=\"https://scholar.google.co.uk/citations?user=MeS5d4gAAAAJ&hl=en\" target=\"_blank\" class=\"text-link\">Prof. Tao Xiang</a>.",
+      "zh": "通过博士答辩。感谢答辩委员 <a href=\"https://scholar.google.co.uk/citations?user=XR6C9BoAAAAJ&hl=en\" target=\"_blank\" class=\"text-link\">Dr. Qianni Zhang</a> 和 <a href=\"https://scholar.google.co.uk/citations?user=MeS5d4gAAAAJ&hl=en\" target=\"_blank\" class=\"text-link\">Prof. Tao Xiang</a>。"
+    }
+  },
+  {
+    "date": "2024-02",
+    "personal": {
+      "en": "<a href=\"https://github.com/szlbiubiubiu/LAFS_CVPR2024\" target=\"_blank\" class=\"text-link\">LAFS</a> accepted to CVPR'24!",
+      "zh": "<a href=\"https://github.com/szlbiubiubiu/LAFS_CVPR2024\" target=\"_blank\" class=\"text-link\">LAFS</a> 被 CVPR'24 接收！"
+    }
+  },
+  {
+    "date": "2024-01",
+    "personal": {
+      "en": "Invited open seminar talk at <a href=\"https://www.riken.jp/en/research/labs/aip/generic_tech/imperfect_inf_learn/\" target=\"_blank\" class=\"text-link\">RIKEN AIP</a>.",
+      "zh": "受邀在 <a href=\"https://www.riken.jp/en/research/labs/aip/generic_tech/imperfect_inf_learn/\" target=\"_blank\" class=\"text-link\">RIKEN AIP</a> 进行学术报告。"
+    }
+  }
+]
